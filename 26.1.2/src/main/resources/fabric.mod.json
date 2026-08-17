@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "scrolltooltips",
+	"version": "${version}",
+	"name": "Scrollable Tooltips",
+	"description": "Scroll long item tooltips with the mouse wheel or keys. Hold Shift for horizontal scroll.",
+	"authors": [
+		"scrolltooltips"
+	],
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/scrolltooltips/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"dev.scrolltooltips.ScrollTooltips"
+		],
+		"client": [
+			"dev.scrolltooltips.ScrollTooltipsClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "scrolltooltips.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

@@ -1,0 +1,7 @@
+{
+	"key.category.scrolltooltips.keys": "Scrollable Tooltips",
+	"key.scrolltooltips.moveUp": "Scroll Tooltip Up",
+	"key.scrolltooltips.moveDown": "Scroll Tooltip Down",
+	"key.scrolltooltips.reset": "Reset Tooltip Scroll",
+	"key.scrolltooltips.horizontal": "Horizontal Scroll Modifier"
+}
